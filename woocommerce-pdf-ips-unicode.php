@@ -2,6 +2,7 @@
 /**
  * Plugin Name:      PDF Invoices & Packing Slips for WooCommerce - Unicode Font Pack
  * Requires Plugins: woocommerce-pdf-invoices-packing-slips
+ * Requires PHP:     8.1
  * Plugin URI:       https://github.com/wpovernight/woocommerce-pdf-ips-unicode
  * Description:      Adds Unicode-capable fonts to PDF Invoices & Packing Slips for WooCommerce to improve character support across multiple languages.
  * Version:          2.0.1
@@ -25,7 +26,7 @@ $plugin_directory_name = basename( $plugin_path );
 $plugin_file           = $plugin_directory_name . '/woocommerce-pdf-ips-unicode.php';
 $github_updater_file   = $plugin_path . 'github-updater/GitHubUpdater.php';
 
-if ( ! class_exists( '\\WPO\\GitHubUpdater\\GitHubUpdater' ) && file_exists( $github_updater_file ) ) {
+if ( version_compare( PHP_VERSION, '8.1', '>=' ) && ! class_exists( '\\WPO\\GitHubUpdater\\GitHubUpdater' ) && file_exists( $github_updater_file ) ) {
 	require_once $github_updater_file;
 }
 
