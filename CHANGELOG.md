@@ -1,5 +1,9 @@
 # Changelog
 
+### v2.0.2
+
+- Fix: Prevent a fatal error on PHP 7.4 and lower.
+
 ### v2.0.1
 
 - Updater: Bump to version 2.0.0
